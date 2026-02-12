@@ -1,0 +1,51 @@
+# Default pipeline configuration
+# CLI arguments override these values.
+
+fund_type: 全部
+min_scale: 0.0
+enrich_details: false
+ret_1y_min: null
+ret_3y_min: null
+ret_5y_min: null
+limit: null
+workers: 4
+
+# Anti-ban throttling
+request_interval: 1.2
+request_jitter: 0.4
+
+# Export mapping for fund compare sheet
+fund_compare_column_map:
+  fund_code: 基金代码
+  fund_name: 基金简称
+  fund_type: 基金类型
+  scale_billion: 基金规模(亿)
+  ret_1m: 近1月
+  ret_3m: 近3月
+  ret_6m: 近6月
+  ret_1y: 近1年收益率
+  ret_3y: 近3年收益率
+  ret_5y: 近5年收益率
+  ret_ytd: 今年来收益率
+  ret_since_inception: 成立来收益率
+  mdd_1y: 近1年最大回撤
+  mdd_3y: 近3年最大回撤
+  sharpe_1y: 近1年夏普比率
+  sharpe_3y: 近3年夏普比率
+  rank_pct: 同类排名百分位
+  fee: 手续费
+  nav: 单位净值
+  manager: 基金经理
+  company: 基金公司
+  inception_date: 成立日期
+
+# Retry policy
+max_items: 200
+
+# Quality thresholds
+coverage_warn: 0.95
+coverage_fail: 0.80
+missing_warn: 0.20
+missing_fail: 0.50
+anomaly_warn: 0.05
+anomaly_fail: 0.20

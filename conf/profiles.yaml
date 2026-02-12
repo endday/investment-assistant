@@ -1,0 +1,47 @@
+# Scoring profiles for fund and stock analysis
+# Use --profile <name> to select a profile
+
+profiles:
+  default:
+    description: "Default balanced scoring weights"
+    fund_weights:
+      ret_1y: 0.35
+      ret_3y: 0.35
+      ret_5y: 0.20
+      ret_since_inception: 0.10
+    stock_weights:
+      pct_change: 0.7
+      volume: 0.3
+
+  conservative:
+    description: "Conservative profile favoring long-term returns"
+    fund_weights:
+      ret_1y: 0.20
+      ret_3y: 0.30
+      ret_5y: 0.35
+      ret_since_inception: 0.15
+    stock_weights:
+      pct_change: 0.5
+      volume: 0.5
+
+  aggressive:
+    description: "Aggressive profile favoring short-term returns"
+    fund_weights:
+      ret_1y: 0.50
+      ret_3y: 0.30
+      ret_5y: 0.15
+      ret_since_inception: 0.05
+    stock_weights:
+      pct_change: 0.8
+      volume: 0.2
+
+  balanced:
+    description: "Balanced profile with equal weights"
+    fund_weights:
+      ret_1y: 0.25
+      ret_3y: 0.25
+      ret_5y: 0.25
+      ret_since_inception: 0.25
+    stock_weights:
+      pct_change: 0.5
+      volume: 0.5

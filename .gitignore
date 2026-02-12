@@ -1,0 +1,31 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual/env and build artifacts
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Tooling/editor
+.idea/
+.claude/
+
+# Runtime outputs
+.coverage
+logs/
+reports/
+data/warehouse/
+data/raw/
+data/curated/
+
+# OS noise
+.DS_Store
+Thumbs.db
